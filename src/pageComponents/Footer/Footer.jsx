@@ -49,6 +49,7 @@ const linkColumns = [
       { label: 'ACCOMMODATION', href: '/accommodation' },
       { label: 'PROFILE', href: '/profile' },
       { label: 'TERMS & CONDITIONS', href: '/terms' },
+      { label: 'TECH TEAM', href: '/credits' },
     ],
   },
 ]
